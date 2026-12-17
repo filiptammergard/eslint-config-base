@@ -175,13 +175,13 @@ importers:
         version: 3.2.0
       '@tammergard/prettier-config':
         specifier: ^3.0.2
-        version: 3.0.2(prettier@3.10.2)
+        version: 3.0.2(prettier@3.10.3)
       eslint:
         specifier: ^10.14.0
         version: 10.17.0
       prettier:
         specifier: ^3.10.1
-        version: 3.10.2
+        version: 3.10.3
 
 packages:
 
@@ -594,8 +594,8 @@ packages:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
 
-  prettier@3.10.2:
-    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -870,9 +870,9 @@ snapshots:
 
   '@pnpm/deps.graph-sequencer@1100.0.1': {}
 
-  '@tammergard/prettier-config@3.0.2(prettier@3.10.2)':
+  '@tammergard/prettier-config@3.0.2(prettier@3.10.3)':
     dependencies:
-      prettier: 3.10.2
+      prettier: 3.10.3
 
   '@types/estree@1.0.10': {}
 
@@ -1108,7 +1108,7 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier@3.10.2: {}
+  prettier@3.10.3: {}
 
   punycode@2.3.1: {}
 
